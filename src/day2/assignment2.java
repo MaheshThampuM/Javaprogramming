@@ -10,16 +10,21 @@ public class assignment2 {
 //	Even= 3
 //	Odd=3
 		
-		int a[]={1,2,3,4,5,6};
+		int a[]={1,2,3,4,5,7};
+		int j=0;
+		int k=0;
 		
 		for(int i=0;i<=a.length-1;i++) {
 			if(a[i]%2==0) {
-				System.out.println("even="+a[i]);
+				//System.out.println("even="+a[i]);
+				j++;
 			}
 			else {
-				System.out.println("odd"+a[i]);
+				//System.out.println("odd"+a[i]);
+				k++;
 			}
 		}
+		System.out.println("odd="+k+"|"+"even="+j);
 
 	}
 
